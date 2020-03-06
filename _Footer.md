@@ -1,0 +1,1 @@
+Written by Kinetic Rootkit & Memories 1337
